@@ -6,12 +6,12 @@ const urlSchema = new mongoose.Schema({
         required:true,
         unique:true,
     },
-    redirectURL:{
+    redirectUrl:{
         type:String,
         required:true,
     },
-    visitHistory:[{timestamp:{type:Number}}],
-},{timestamp:true});
+    visitHistory:[{timestamps:{type:Number}}],
+},{timestamps:true});
 
 const URL = mongoose.model("url",urlSchema);
 module.exports = URL;
